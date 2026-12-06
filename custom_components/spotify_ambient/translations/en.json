@@ -6,28 +6,26 @@
   "config": {
     "abort": {
       "already_configured": "This Spotify account is already configured.",
-      "missing_configuration": "Application credentials have not been configured.",
-      "missing_credentials": "Add Spotify Ambient application credentials first.",
       "oauth_implementation_unavailable": "The OAuth implementation is unavailable."
     },
     "step": {
       "pick_implementation": {
-        "title": "Choose credentials"
+        "title": "Choose Spotify credentials"
       }
     }
   },
   "options": {
     "step": {
       "init": {
-        "title": "Spotify Ambient lighting",
-        "description": "Assign your Hue Play Bars, LED strips, and other color lights to palette roles.",
+        "title": "Spotify Ambient settings",
+        "description": "Only lights already ON when a music session starts can be affected. Your selected person entity must be home. Lights that were OFF are never switched on.",
         "data": {
           "primary_lights": "Primary-color lights",
           "secondary_lights": "Secondary-color lights",
           "accent_lights": "Accent-color lights",
-          "brightness": "Brightness",
-          "transition": "Transition time",
-          "enabled": "Enable Spotify lighting"
+          "presence_entity": "Presence person (must be home)",
+          "brightness": "Ambient brightness",
+          "transition": "Color transition time"
         }
       }
     }

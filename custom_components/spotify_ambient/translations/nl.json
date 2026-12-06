@@ -6,28 +6,26 @@
   "config": {
     "abort": {
       "already_configured": "Dit Spotify-account is al geconfigureerd.",
-      "missing_configuration": "De applicatiegegevens zijn nog niet geconfigureerd.",
-      "missing_credentials": "Voeg eerst Spotify Ambient-applicatiegegevens toe.",
       "oauth_implementation_unavailable": "De OAuth-implementatie is niet beschikbaar."
     },
     "step": {
       "pick_implementation": {
-        "title": "Kies applicatiegegevens"
+        "title": "Kies Spotify-inloggegevens"
       }
     }
   },
   "options": {
     "step": {
       "init": {
-        "title": "Spotify Ambient-verlichting",
-        "description": "Koppel je Hue Play Bars, ledstrips en andere kleurlampen aan de kleuren uit de albumhoes.",
+        "title": "Spotify Ambient-instellingen",
+        "description": "Alleen lampen die AAN staan wanneer een muzieksessie begint, mogen worden aangepast. De geselecteerde persoon moet thuis zijn. Lampen die UIT stonden worden nooit ingeschakeld.",
         "data": {
           "primary_lights": "Lampen voor primaire kleur",
           "secondary_lights": "Lampen voor secundaire kleur",
           "accent_lights": "Lampen voor accentkleur",
-          "brightness": "Helderheid",
-          "transition": "Overgangstijd",
-          "enabled": "Spotify-verlichting inschakelen"
+          "presence_entity": "Persoon voor aanwezigheid (moet thuis zijn)",
+          "brightness": "Helderheid tijdens Ambient",
+          "transition": "Kleur-overgangstijd"
         }
       }
     }
