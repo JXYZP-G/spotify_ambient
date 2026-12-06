@@ -4,10 +4,22 @@
   "version": "0.3.0",
   "documentation": "https://github.com/JXYZP-G/spotify_ambient",
   "issue_tracker": "https://github.com/JXYZP-G/spotify_ambient/issues",
-  "codeowners": ["@JXYZP-G"],
+  "codeowners": [
+    "@JXYZP-G"
+  ],
   "config_flow": true,
-  "dependencies": ["application_credentials"],
-  "after_dependencies": ["hue"],
+  "dependencies": [
+    "application_credentials"
+  ],
+  "after_dependencies": [
+    "hue"
+  ],
   "iot_class": "cloud_polling",
-  "requirements": ["Pillow>=11.3.0"]
+  "requirements": [
+    "Pillow>=11.3.0"
+  ],
+  "categories": [
+    "media_entertainment.music_radio_services",
+    "lighting"
+  ]
 }
