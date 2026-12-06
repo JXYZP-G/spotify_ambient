@@ -5,6 +5,8 @@ import logging
 DOMAIN = "spotify_ambient"
 LOGGER = logging.getLogger(__package__)
 SPOTIFY_API_BASE = "https://api.spotify.com/v1"
+SPOTIFY_AUTHORIZE_URL = "https://accounts.spotify.com/authorize"
+SPOTIFY_TOKEN_URL = "https://accounts.spotify.com/api/token"
 SPOTIFY_SCOPES = "user-read-currently-playing user-read-playback-state user-read-private"
 CONF_PRIMARY_LIGHTS = "primary_lights"
 CONF_SECONDARY_LIGHTS = "secondary_lights"
