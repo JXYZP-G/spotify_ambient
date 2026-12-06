@@ -1,9 +1,13 @@
 {
   "domain": "spotify_ambient",
   "name": "Spotify Ambient",
-  "version": "0.3.0",
-  "documentation": "https://github.com/JXYZP-G/spotify_ambient",
-  "issue_tracker": "https://github.com/JXYZP-G/spotify_ambient/issues",
+  "after_dependencies": [
+    "hue"
+  ],
+  "categories": [
+    "media_entertainment.music_radio_services",
+    "lighting"
+  ],
   "codeowners": [
     "@JXYZP-G"
   ],
@@ -11,15 +15,8 @@
   "dependencies": [
     "application_credentials"
   ],
-  "after_dependencies": [
-    "hue"
-  ],
+  "documentation": "https://github.com/JXYZP-G/spotify_ambient",
   "iot_class": "cloud_polling",
-  "requirements": [
-    "Pillow>=11.3.0"
-  ],
-  "categories": [
-    "media_entertainment.music_radio_services",
-    "lighting"
-  ]
+  "issue_tracker": "https://github.com/JXYZP-G/spotify_ambient/issues",
+  "version": "0.3.0"
 }
