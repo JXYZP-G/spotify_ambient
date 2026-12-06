@@ -1,6 +1,5 @@
 {
-    "name": "Spotify Ambient",
-    "country": "NL",
-    "homeassistant": "2026.7.0",
-    "render_readme": true
+  "name": "Spotify Ambient",
+  "homeassistant": "2026.7.0",
+  "render_readme": true
 }
